@@ -1,14 +1,12 @@
 import { motion } from "motion/react";
-import { Mail, MapPin, Phone } from "lucide-react";
-import { SiWhatsapp } from "react-icons/si";
+import { Mail, MapPin } from "lucide-react";
 import { MaskedWords } from "@/components/ui/masked-words";
-import { useLocale, useSectionIds, useUi } from "@/lib/i18n";
-import { CONTACT, WHATSAPP_MESSAGE_EN, whatsappLink } from "@/lib/site";
+import { useSectionIds, useUi } from "@/lib/i18n";
+import { CONTACT } from "@/lib/site";
 import { ContactForm } from "./contact-form";
 import { reveal } from "@/lib/motion";
 
 export function Contact() {
-  const locale = useLocale();
   const t = useUi().contact;
   const ids = useSectionIds();
   return (
@@ -35,19 +33,6 @@ export function Contact() {
             <a className="flex w-fit items-center gap-3" href={`mailto:${CONTACT.email}`}>
               <Mail className="size-5" aria-hidden="true" />
               <span className="link-wipe">{CONTACT.email}</span>
-            </a>
-            <a className="flex w-fit items-center gap-3" href={`tel:${CONTACT.phone}`}>
-              <Phone className="size-5" aria-hidden="true" />
-              <span className="link-wipe">{CONTACT.phoneLabel}</span>
-            </a>
-            <a
-              className="flex w-fit items-center gap-3 font-semibold"
-              href={locale === "en" ? whatsappLink(WHATSAPP_MESSAGE_EN) : whatsappLink()}
-              target="_blank"
-              rel="noreferrer noopener"
-            >
-              <SiWhatsapp className="size-5" aria-hidden="true" />
-              <span className="link-wipe">{t.whatsapp}</span>
             </a>
             <p className="flex items-center gap-3 opacity-75">
               <MapPin className="size-5" aria-hidden="true" /> {CONTACT.city} · {t.location}

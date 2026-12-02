@@ -1,8 +1,7 @@
 import { useEffect, useState } from "react";
 import { ArrowRight, Mail } from "lucide-react";
-import { SiWhatsapp } from "react-icons/si";
-import { useLocale, useSectionIds, useUi } from "@/lib/i18n";
-import { CONTACT, WHATSAPP_MESSAGE_EN, whatsappLink } from "@/lib/site";
+import { useSectionIds, useUi } from "@/lib/i18n";
+import { CONTACT } from "@/lib/site";
 import { useScrollingUp } from "@/lib/use-scroll-direction";
 
 /**
@@ -10,7 +9,6 @@ import { useScrollingUp } from "@/lib/use-scroll-direction";
  * a sakrije se kad je kontakt forma vidljiva (tada je ionako pred očima).
  */
 export function StickyCta() {
-  const locale = useLocale();
   const t = useUi().stickyCta;
   const ids = useSectionIds();
   const [pastHero, setPastHero] = useState(false);
@@ -58,16 +56,6 @@ export function StickyCta() {
         className={iconLink}
       >
         <Mail className="size-4" aria-hidden="true" />
-      </a>
-      <a
-        href={locale === "en" ? whatsappLink(WHATSAPP_MESSAGE_EN) : whatsappLink()}
-        target="_blank"
-        rel="noreferrer noopener"
-        aria-label={t.whatsapp}
-        tabIndex={visible ? 0 : -1}
-        className={iconLink}
-      >
-        <SiWhatsapp className="size-4" aria-hidden="true" />
       </a>
       <a
         href={`#${ids.contact}`}

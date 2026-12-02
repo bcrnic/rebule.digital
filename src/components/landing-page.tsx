@@ -1,6 +1,5 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, Check, ChevronDown } from "lucide-react";
-import { SiWhatsapp } from "react-icons/si";
 import { Pricing } from "@/components/home/pricing";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
@@ -13,7 +12,7 @@ import { getProject, projectSrcSet } from "@/lib/projects";
 import { breadcrumbSchema, faqSchema } from "@/lib/schema";
 import { requestPackage } from "@/lib/package-request";
 import { seo } from "@/lib/seo";
-import { SITE_URL, absoluteUrl, whatsappLink } from "@/lib/site";
+import { SITE_URL, absoluteUrl } from "@/lib/site";
 
 function findPlan(name?: string) {
   if (!name) return undefined;
@@ -105,20 +104,6 @@ export function LandingPageView({ path }: { path: string }) {
                 <Link to="/" hash="kontakt">
                   Zatraži ponudu <ArrowRight className="size-4" />
                 </Link>
-              </Button>
-              <Button
-                variant="ghost"
-                size="lg"
-                className="gap-2 rounded-2xl border border-emerald-500/20 bg-emerald-500/10 text-emerald-800 hover:bg-emerald-500/20 dark:text-emerald-400"
-                asChild
-              >
-                <a
-                  href={whatsappLink(page.whatsappMessage)}
-                  target="_blank"
-                  rel="noreferrer noopener"
-                >
-                  <SiWhatsapp className="size-4" aria-hidden="true" /> WhatsApp poruka
-                </a>
               </Button>
             </div>
           </div>

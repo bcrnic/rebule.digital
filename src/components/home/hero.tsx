@@ -1,6 +1,5 @@
-import { Pause, Play } from "lucide-react";
+import { Mail, Pause, Play } from "lucide-react";
 import { useEffect, useRef } from "react";
-import { SiWhatsapp } from "react-icons/si";
 import { RollCtaInner } from "@/components/ui/roll-cta";
 import { rollCtaClass } from "@/components/ui/roll-cta-class";
 import { WordRotator } from "@/components/ui/word-rotator";
@@ -8,7 +7,7 @@ import { getHomeContent } from "@/content/home";
 import { useLocale, useSectionIds, useUi } from "@/lib/i18n";
 import { PortraitFlip } from "./portrait-flip";
 import { isMotionPaused, setMotionPaused, useMotionPaused } from "@/lib/motion-pause";
-import { WHATSAPP_MESSAGE_EN, whatsappLink } from "@/lib/site";
+import { CONTACT } from "@/lib/site";
 
 /**
  * Traka sa uslugama: niz se ponavlja dvaput da animacija može da se vrti bez skoka.
@@ -158,13 +157,11 @@ export function Hero() {
                       <RollCtaInner label={t.bookCall} hoverLabel={t.bookCallHover} />
                     </a>
                     <a
-                      href={locale === "en" ? whatsappLink(WHATSAPP_MESSAGE_EN) : whatsappLink()}
-                      target="_blank"
-                      rel="noreferrer noopener"
+                      href={`mailto:${CONTACT.email}`}
                       className="inline-flex w-fit items-center gap-2 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
                     >
-                      <SiWhatsapp className="size-4 text-[#25D366]" aria-hidden="true" />
-                      <span className="link-wipe">{t.whatsapp}</span>
+                      <Mail className="size-4" aria-hidden="true" />
+                      <span className="link-wipe">{t.emailMe}</span>
                     </a>
                   </div>
                 </div>

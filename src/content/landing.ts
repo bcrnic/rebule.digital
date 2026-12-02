@@ -32,7 +32,6 @@ export type LandingPage = {
   faqs: LandingFaq[];
   /** Putanje drugih stranica usluga na koje ova stranica linkuje. */
   related: string[];
-  whatsappMessage: string;
   /** Kratak video spot (public/video) koji ilustruje glavnu korist stranice. */
   spot?: SpotId;
 };
@@ -99,7 +98,6 @@ export const landingPages: LandingPage[] = [
       "/sajt-za-majstore",
       "/odrzavanje-sajta",
     ],
-    whatsappMessage: "Zdravo Bojane, zainteresovan sam za izradu sajta.",
   },
   {
     path: "/cene-izrade-sajta",
@@ -154,7 +152,6 @@ export const landingPages: LandingPage[] = [
       },
     ],
     related: ["/izrada-sajtova-novi-sad", "/online-zakazivanje-termina", "/odrzavanje-sajta"],
-    whatsappMessage: "Zdravo Bojane, zanima me ponuda za izradu sajta.",
   },
   {
     path: "/online-zakazivanje-termina",
@@ -216,7 +213,6 @@ export const landingPages: LandingPage[] = [
       },
     ],
     related: ["/sajt-za-frizerski-salon", "/izrada-sajtova-novi-sad", "/cene-izrade-sajta"],
-    whatsappMessage: "Zdravo Bojane, zanima me sajt sa online zakazivanjem termina.",
   },
   {
     path: "/sajt-za-frizerski-salon",
@@ -278,7 +274,6 @@ export const landingPages: LandingPage[] = [
       },
     ],
     related: ["/online-zakazivanje-termina", "/izrada-sajtova-novi-sad", "/cene-izrade-sajta"],
-    whatsappMessage: "Zdravo Bojane, zanima me sajt za frizerski salon.",
   },
   {
     path: "/sajt-za-majstore",
@@ -339,7 +334,6 @@ export const landingPages: LandingPage[] = [
       },
     ],
     related: ["/izrada-sajtova-novi-sad", "/cene-izrade-sajta", "/odrzavanje-sajta"],
-    whatsappMessage: "Zdravo Bojane, zanima me sajt za moj zanat.",
   },
   {
     path: "/odrzavanje-sajta",
@@ -389,7 +383,6 @@ export const landingPages: LandingPage[] = [
       },
     ],
     related: ["/cene-izrade-sajta", "/izrada-sajtova-novi-sad"],
-    whatsappMessage: "Zdravo Bojane, zanima me održavanje sajta.",
   },
 ];
 

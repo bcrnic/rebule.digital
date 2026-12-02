@@ -73,10 +73,7 @@ function PrivacyPage() {
               <li>broj telefona, ako ga unesete,</li>
               <li>tip projekta i poruku koju napišete.</li>
             </ul>
-            <p>
-              Ako me kontaktirate mejlom, telefonom ili preko WhatsApp-a, dobijam podatke koje mi
-              tom prilikom pošaljete.
-            </p>
+            <p>Ako me kontaktirate mejlom, dobijam podatke koje mi tom prilikom pošaljete.</p>
           </Section>
 
           <Section title="Zašto ih koristim">
@@ -108,10 +105,7 @@ function PrivacyPage() {
               Sajt ne koristi kolačiće za analitiku ni oglašavanje. U vašem pregledaču čuva se samo
               izbor svetle ili tamne teme.
             </p>
-            <p>
-              Fontovi se učitavaju sa samog sajta, bez spoljnih servisa. Klikom na dugme za WhatsApp
-              prelazite na WhatsApp, gde važe njihova pravila privatnosti.
-            </p>
+            <p>Fontovi se učitavaju sa samog sajta, bez spoljnih servisa.</p>
           </Section>
 
           <Section title="Vaša prava">

@@ -74,10 +74,7 @@ function PrivacyPage() {
               <li>your phone number, if you enter it,</li>
               <li>the project type and the message you write.</li>
             </ul>
-            <p>
-              If you contact me by email, phone or WhatsApp, I receive the data you send me in that
-              message.
-            </p>
+            <p>If you contact me by email, I receive the data you send me in that message.</p>
           </Section>
 
           <Section title="Why I use it">
@@ -111,10 +108,7 @@ function PrivacyPage() {
               The website does not use cookies for analytics or advertising. Your browser only
               stores your choice of light or dark theme.
             </p>
-            <p>
-              Fonts are loaded from the website itself, without external services. If you click the
-              WhatsApp button, you move to WhatsApp, where their privacy rules apply.
-            </p>
+            <p>Fonts are loaded from the website itself, without external services.</p>
           </Section>
 
           <Section title="Your rights">
