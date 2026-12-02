@@ -46,7 +46,7 @@ const sr = {
     lede: "Brzi sajtovi za salone, majstore i lokalne firme. Radite direktno sa mnom, od prvog razgovora do lansiranja, a cenu znate unapred.",
     bookCall: "Zatraži ponudu",
     bookCallHover: "Odgovor za 1 radni dan",
-    whatsapp: "ili mi piši na WhatsApp",
+    emailMe: "ili mi pišite mejlom",
     quoteLabel: "Utisak klijenta",
     marquee: [
       "Sajtovi za salone",
@@ -65,7 +65,6 @@ const sr = {
   stickyCta: {
     label: "Brze akcije",
     email: "Pošalji email",
-    whatsapp: "Piši na WhatsApp",
     book: "Zatraži ponudu",
     bookShort: "Ponuda",
   },
@@ -146,7 +145,6 @@ const sr = {
     kicker: "Kontakt",
     title: "Hajde da napravimo nešto što radi.",
     text: "Ispričajte mi ukratko o svom poslu. Odgovoriću u roku od jednog radnog dana sa prvim predlogom.",
-    whatsapp: "Pišite mi na WhatsApp",
     location: "rad sa klijentima svuda",
   },
   form: {
@@ -261,7 +259,7 @@ const en: UiStrings = {
     lede: "Fast websites for salons, tradespeople and local businesses. You work directly with me from the first call to launch, and the price is fixed up front.",
     bookCall: "Get a quote",
     bookCallHover: "Reply within 1 business day",
-    whatsapp: "or message me on WhatsApp",
+    emailMe: "or send me an email",
     quoteLabel: "Client feedback",
     marquee: [
       "Websites for salons",
@@ -280,7 +278,6 @@ const en: UiStrings = {
   stickyCta: {
     label: "Quick actions",
     email: "Send an email",
-    whatsapp: "Message on WhatsApp",
     book: "Get a quote",
     bookShort: "Quote",
   },
@@ -361,7 +358,6 @@ const en: UiStrings = {
     kicker: "Contact",
     title: "Let's build something that works.",
     text: "Tell me briefly about your business. I will reply within one working day with a first proposal.",
-    whatsapp: "Message me on WhatsApp",
     location: "working with clients everywhere",
   },
   form: {

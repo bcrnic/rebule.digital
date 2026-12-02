@@ -70,7 +70,7 @@ export const faqsEn = [
   {
     question: "Do you work with clients outside Serbia?",
     answer:
-      "Yes. I work remotely with clients from other countries. We talk over video calls, email or WhatsApp, and all prices are in euros.",
+      "Yes. I work remotely with clients from other countries. We talk over video calls or email, and all prices are in euros.",
   },
   {
     question: "What if I don't have texts and photos ready?",

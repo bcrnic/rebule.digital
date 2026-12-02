@@ -17,18 +17,9 @@ export const FOUNDER = {
 
 export const CONTACT = {
   email: env.VITE_CONTACT_EMAIL ?? "bojan@rebule.rs",
-  phone: env.VITE_CONTACT_PHONE ?? "+381643007002",
-  phoneLabel: env.VITE_CONTACT_PHONE_LABEL ?? "+381 64 300 7002",
   instagram:
     (env.VITE_INSTAGRAM_URL as string | undefined) ?? "https://www.instagram.com/rebule.digital/",
   city: "Novi Sad",
 };
-
-export const WHATSAPP_MESSAGE = "Zdravo Bojane, zainteresovan sam za izradu sajta.";
-
-export const WHATSAPP_MESSAGE_EN = "Hi Bojan, I'm interested in a website.";
-
-export const whatsappLink = (message = WHATSAPP_MESSAGE) =>
-  `https://wa.me/${CONTACT.phone.replace(/\D/g, "")}?text=${encodeURIComponent(message)}`;
 
 export const absoluteUrl = (path = "/") => `${SITE_URL}${path === "/" ? "" : path}`;

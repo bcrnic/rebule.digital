@@ -105,7 +105,7 @@ export const faqs = [
   {
     question: "Da li radite samo sa firmama iz Novog Sada?",
     answer:
-      "Ne. Studio je u Novom Sadu, ali sve može da se uradi online: razgovaramo telefonom ili preko WhatsApp-a, a dizajn i izmene vam šaljem na pregled. Radim sa firmama iz cele Srbije i regiona.",
+      "Ne. Studio je u Novom Sadu, ali sve može da se uradi online: razgovaramo preko video poziva ili mejla, a dizajn i izmene vam šaljem na pregled. Radim sa firmama iz cele Srbije i regiona.",
   },
   {
     question: "Da li mi treba sajt ako već imam Instagram?",
