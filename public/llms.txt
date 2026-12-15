@@ -8,7 +8,7 @@ Paketi (cene "od", tačna ponuda posle kratkog razgovora; domen se plaća posebn
 - Zakazivanje, od 650 €: sve iz paketa Biznis, uz formu za zahtev za termin (klijent bira uslugu, datum i deo dana, a vlasnik potvrđuje).
 - Online rezervacija, od 900 €: kalendar slobodnih termina u kom klijent sam rezerviše, uz stranicu za upravljanje terminima.
 - Održavanje, 30 € mesečno: hosting, SSL, backup, praćenje dostupnosti i oko sat vremena izmena.
-- Posle izrade: domen oko 15 € godišnje, na ime klijenta; prva godina hostinga uključena; izmene bez održavanja 20 € po satu.
+- Posle izrade: domen oko 15 € godišnje, na ime klijenta; prva godina hostinga uključena, posle toga hosting plaća klijent (uz održavanje je uračunat u 30 € mesečno); rok domena prati Bojan i javlja pre obnove; izmene bez održavanja 20 € po satu.
 
 Saradnja: besplatan uvodni razgovor, dve runde izmena uključene u cenu, odgovor na upit u roku od jednog radnog dana. Domen se registruje na ime klijenta, a posle uplate sajt, tekstovi, slike i kod pripadaju klijentu. Do sada je urađeno više od 20 sajtova.
 

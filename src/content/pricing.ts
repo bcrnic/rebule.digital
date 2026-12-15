@@ -73,11 +73,11 @@ export type CostItem = { title: string; text: string };
 export const afterLaunchCosts: CostItem[] = [
   {
     title: "Domen",
-    text: "Oko 15 € godišnje. Registruje se na vaše ime i plaća direktno registru.",
+    text: "Oko 15 € godišnje. Registruje se na vaše ime i plaćate ga direktno registru. Ja pratim rok i javljam vam pre obnove.",
   },
   {
     title: "Hosting",
-    text: "Prva godina je uključena u cenu izrade. Posle toga je deo održavanja.",
+    text: "Prva godina je uključena u cenu izrade. Posle toga hosting plaćate vi: uz održavanje je uračunat u 30 € mesečno, a bez održavanja se plaća posebno.",
   },
   {
     title: "Bez održavanja",
@@ -152,11 +152,11 @@ const onlineBookingPriceEn = "900 €";
 const afterLaunchCostsEn: CostItem[] = [
   {
     title: "Domain",
-    text: "About 15 € a year, registered in your name and paid directly to the registrar.",
+    text: "About 15 € a year, registered in your name and paid by you directly to the registrar. I track the renewal date and remind you before it is due.",
   },
   {
     title: "Hosting",
-    text: "The first year is included in the build price. After that it is part of maintenance.",
+    text: "The first year is included in the build price. After that you pay for hosting: with maintenance it is included in the 30 € a month, without maintenance it is paid separately.",
   },
   {
     title: "Without maintenance",
