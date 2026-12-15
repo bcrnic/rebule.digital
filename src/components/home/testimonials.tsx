@@ -9,13 +9,14 @@ export function Testimonials() {
   const locale = useLocale();
   const t = useUi().testimonials;
   const ids = useSectionIds();
-  const { testimonials } = getHomeContent(locale);
+  // Prvi utisak već stoji u hero sekciji, pa ga ovde ne ponavljamo.
+  const testimonials = getHomeContent(locale).testimonials.slice(1);
   const [open, close] = locale === "en" ? ["“", "”"] : ["„", "“"];
   return (
     <section id={ids.testimonials} className="scroll-mt-20 py-16 sm:py-24">
       <div className="mx-auto max-w-[90rem] px-5 lg:px-10">
         <SectionTitle number="06" eyebrow={t.eyebrow} title={t.title} text={t.text} />
-        <div className="-mx-5 mt-10 flex scroll-px-5 snap-x snap-mandatory gap-6 overflow-x-auto px-5 sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-x-12 sm:overflow-visible sm:px-0">
+        <div className="-mx-5 mt-10 flex scroll-px-5 snap-x snap-mandatory gap-6 overflow-x-auto px-5 sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-x-12 lg:grid-cols-3 sm:overflow-visible sm:px-0">
           {testimonials.map((item) => (
             <motion.figure
               {...reveal}

@@ -37,7 +37,7 @@ export const spots: Spot[] = [
   },
   {
     id: "sajt7",
-    title: "Gotovo za 7 do 14 dana",
+    title: "Gotovo za 7 do 14 radnih dana",
     text: "Bez meseci čekanja, a cenu znate unapred.",
     path: "/cene-izrade-sajta",
     points: ["Fiksna cena od 250 €", "Rok upisan u ponudu", "Radite direktno sa mnom"],

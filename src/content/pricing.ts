@@ -65,7 +65,7 @@ export const pricingNotes = [
 ];
 
 /** Online rezervacija (kalendar slobodnih termina) je zaseban projekat sa okvirnom cenom. */
-export const onlineBookingPrice = "od 900 €";
+export const onlineBookingPrice = "900 €";
 
 export type CostItem = { title: string; text: string };
 
@@ -147,7 +147,7 @@ const pricingNotesEn = [
   "Most websites are ready in 7 to 14 working days.",
 ];
 
-const onlineBookingPriceEn = "from 900 €";
+const onlineBookingPriceEn = "900 €";
 
 const afterLaunchCostsEn: CostItem[] = [
   {
