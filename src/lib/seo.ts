@@ -44,6 +44,13 @@ export function seo({
       { property: "og:url", content: url },
       { property: "og:type", content: type },
       { property: "og:image", content: image },
+      {
+        property: "og:image:alt",
+        content:
+          locale === "en"
+            ? `${SITE_NAME} - Web studio for small businesses`
+            : `${SITE_NAME} - Web studio za mikro firme`,
+      },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: title },
       { name: "twitter:description", content: description },

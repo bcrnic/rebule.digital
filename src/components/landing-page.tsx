@@ -137,7 +137,7 @@ export function LandingPageView({ path }: { path: string }) {
               className="mx-auto w-full max-w-[280px]"
             />
             <div>
-              <p className="label-mono text-primary">Za 13 sekundi</p>
+              <p className="label-mono text-primary">Video od 13 sekundi</p>
               <h2 className="mt-4 font-poster text-[clamp(2.5rem,5vw,4.5rem)] uppercase leading-[0.92] tracking-normal">
                 {spot.title}
               </h2>

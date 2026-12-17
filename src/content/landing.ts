@@ -139,7 +139,7 @@ export const landingPages: LandingPage[] = [
       {
         question: "Da li ima skrivenih troškova?",
         answer:
-          "Ne. Dobijate fiksnu ponudu pre početka. Posebno se plaća samo domen, a mesečno održavanje je opciono.",
+          "Ne. Dobijate fiksnu ponudu pre početka. Posebno se plaćaju samo domen i hosting posle prve godine, a mesečno održavanje je opciono.",
       },
       {
         question: "Zašto su neke ponude na internetu jeftinije?",
@@ -357,8 +357,8 @@ export const landingPages: LandingPage[] = [
         text: "Bez praćenja dostupnosti problem primetite tek kad neko kaže da sajt ne radi.",
       },
       {
-        title: "Istekne domen ili SSL",
-        text: "Pretraživač tada prikaže upozorenje i posetioci odlaze.",
+        title: "Istekne hosting ili SSL",
+        text: "Sajt prestane da radi ili pretraživač prikaže upozorenje, i posetioci odlaze.",
       },
     ],
     featuresTitle: "Šta je uključeno",
@@ -375,7 +375,7 @@ export const landingPages: LandingPage[] = [
       {
         question: "Da li je održavanje obavezno?",
         answer:
-          "Nije. Sajt je vaš i bez održavanja. Ono postoji da ne morate sami da brinete o hostingu i izmenama.",
+          "Nije. Sajt je vaš i bez održavanja. Tada hosting posle prve godine plaćate posebno, a rok domena i dalje pratim ja. Održavanje postoji da ne morate sami da brinete o hostingu i izmenama.",
       },
       {
         question: "Šta ako mi treba više od sat vremena izmena?",

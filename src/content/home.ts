@@ -119,7 +119,7 @@ export type Stat = { value: string; label: string; note?: string };
 /** Činjenice u delu "O meni" (samo tačni podaci, dobijeni od Bojana). */
 export const aboutStats: Stat[] = [
   { value: "20+", label: "urađenih sajtova", note: "za klijente, agencije i sopstvene projekte" },
-  { value: "7 do 14", label: "dana do lansiranja" },
+  { value: "7 do 14", label: "radnih dana do lansiranja" },
   { value: "2 runde", label: "izmena uključene u cenu" },
   { value: "1 radni dan", label: "do odgovora na upit" },
 ];

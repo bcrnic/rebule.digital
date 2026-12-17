@@ -53,7 +53,7 @@ export function Pricing({ title, showMoreLink = false, number }: PricingProps) {
                 )}
               </div>
               <p className="mt-8 flex items-baseline gap-2">
-                <span className="label-mono text-muted-foreground">{t.from}</span>
+                <span className="label-mono text-muted-foreground">{t.from}</span>{" "}
                 <span className="font-poster text-7xl leading-none tracking-normal">
                   {plan.price}
                 </span>
@@ -92,9 +92,19 @@ export function Pricing({ title, showMoreLink = false, number }: PricingProps) {
           >
             <div className="flex items-baseline justify-between gap-4">
               <h3 className="font-display text-xl font-semibold">{t.calendarTitle}</h3>
-              <p className="shrink-0 font-poster text-2xl tracking-normal">{onlineBooking}</p>
+              <p className="shrink-0 font-poster text-2xl tracking-normal">
+                {t.from} {onlineBooking}
+              </p>
             </div>
             <p className="leading-relaxed text-muted-foreground">{t.calendarText}</p>
+            <Link
+              to={home}
+              hash={ids.contact}
+              onClick={() => requestPackage({ name: t.calendarTitle, price: onlineBooking })}
+              className="mt-auto inline-flex w-fit items-center gap-2 pt-2 text-sm font-semibold text-foreground underline decoration-border underline-offset-4 hover:decoration-foreground"
+            >
+              {t.requestQuote} <ArrowRight className="size-4" />
+            </Link>
           </motion.article>
 
           <motion.article
@@ -118,6 +128,16 @@ export function Pricing({ title, showMoreLink = false, number }: PricingProps) {
                 </li>
               ))}
             </ul>
+            <Link
+              to={home}
+              hash={ids.contact}
+              onClick={() =>
+                requestPackage({ name: maintenancePlan.name, price: maintenancePlan.price })
+              }
+              className="mt-auto inline-flex w-fit items-center gap-2 pt-2 text-sm font-semibold text-foreground underline decoration-border underline-offset-4 hover:decoration-foreground"
+            >
+              {t.requestQuote} <ArrowRight className="size-4" />
+            </Link>
           </motion.article>
         </div>
 

@@ -132,7 +132,7 @@ export function Hero() {
                 <span className="block font-poster text-[clamp(3.75rem,9.2vw,8.75rem)] uppercase leading-[0.86] tracking-[-0.01em] text-foreground">
                   {t.titleLines.map((line) => (
                     <span key={line} className="block">
-                      {line}
+                      {line}{" "}
                     </span>
                   ))}
                   <WordRotator words={[t.titleAccent, ...t.titleRotate]} className="text-primary" />
