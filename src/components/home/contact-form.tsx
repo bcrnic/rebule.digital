@@ -150,7 +150,7 @@ export function ContactForm() {
       <p className="text-xs leading-relaxed opacity-75 sm:col-span-2">
         {t.privacyBefore}{" "}
         <Link
-          to={locale === "en" ? "/en/privacy" : "/privatnost"}
+          to={locale === "en" ? "/en/privacy/" : "/privatnost/"}
           className="underline hover:opacity-80"
         >
           {t.privacyLink}

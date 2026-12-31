@@ -20,7 +20,7 @@ export function Pricing({ title, showMoreLink = false, number }: PricingProps) {
   const locale = useLocale();
   const t = useUi().pricing;
   const ids = useSectionIds();
-  const home = locale === "en" ? "/en" : "/";
+  const home = locale === "en" ? "/en/" : "/";
   const {
     plans: pricingPlans,
     maintenance: maintenancePlan,
@@ -162,7 +162,7 @@ export function Pricing({ title, showMoreLink = false, number }: PricingProps) {
           </ul>
           {showMoreLink && (
             <Link
-              to="/cene-izrade-sajta"
+              to="/cene-izrade-sajta/"
               className="inline-flex shrink-0 items-center gap-2 text-sm font-semibold text-foreground underline decoration-border underline-offset-4 hover:decoration-foreground"
             >
               {t.moreLink} <ArrowRight className="size-4" />

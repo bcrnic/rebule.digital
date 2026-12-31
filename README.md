@@ -72,6 +72,13 @@ Sajt je na srpskom (`/`) i engleskom (`/en`). Engleska verzija pokriva početnu,
 
 Kad menjate tekst na srpskom, izmenite i engleski prevod.
 
+## 🔗 Adrese stranica
+
+Adresa svake stranice se završava kosom crtom (`https://rebule.rs/cene-izrade-sajta/`), jer Netlify
+adresu bez nje preusmerava. Isti oblik važi za `public/sitemap.xml`, `public/llms.txt`, canonical,
+hreflang i linkove; o oznakama brine `absoluteUrl` u `src/lib/site.ts`, a o linkovima
+`trailingSlash: "always"` u `src/router.tsx`.
+
 ## 🗂️ Struktura
 
 - `src/routes/` - rute (TanStack Router, file-based)

@@ -16,7 +16,7 @@ export function SiteFooter() {
       <div className="glass mx-auto flex max-w-[90rem] flex-col items-center gap-8 px-6 py-10 text-center sm:px-10">
         <div className="flex flex-col items-center gap-3">
           <Link
-            to={locale === "en" ? "/en" : "/"}
+            to={locale === "en" ? "/en/" : "/"}
             className="text-primary transition-opacity hover:opacity-80"
           >
             <BrandLogo className="h-16 w-auto" />
@@ -68,7 +68,7 @@ export function SiteFooter() {
             ·
           </span>
           <Link
-            to={locale === "en" ? "/en/privacy" : "/privatnost"}
+            to={locale === "en" ? "/en/privacy/" : "/privatnost/"}
             className="transition-colors hover:text-primary"
           >
             <span className="link-wipe">{t.privacy}</span>

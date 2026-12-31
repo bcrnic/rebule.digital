@@ -10,7 +10,7 @@ import { categoryLabel, projectSrcSet, type Project } from "@/lib/projects";
 export function ProjectCard({ project }: { project: Project }) {
   const locale = useLocale();
   const t = useUi().projectCard;
-  const projectRoute = locale === "en" ? "/en/project/$id" : "/projekat/$id";
+  const projectRoute = locale === "en" ? "/en/project/$id/" : "/projekat/$id/";
   const imgRef = useRef<HTMLImageElement>(null);
 
   // Uglovi "nišana" koji se pojave oko slike na hover.

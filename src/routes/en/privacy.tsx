@@ -48,7 +48,7 @@ function PrivacyPage() {
           className="mb-8 -ml-3 gap-2 text-muted-foreground hover:text-foreground"
           asChild
         >
-          <Link to="/en">
+          <Link to="/en/">
             <ArrowLeft className="size-4" /> Back to the homepage
           </Link>
         </Button>

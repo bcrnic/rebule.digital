@@ -19,8 +19,8 @@ export function ProjectPage({ project, prevProject, nextProject }: ProjectPagePr
   const locale = useLocale();
   const t = useUi().project;
   const ids = useSectionIds();
-  const home = locale === "en" ? "/en" : "/";
-  const projectRoute = locale === "en" ? "/en/project/$id" : "/projekat/$id";
+  const home = locale === "en" ? "/en/" : "/";
+  const projectRoute = locale === "en" ? "/en/project/$id/" : "/projekat/$id/";
   const projectUrl = (id: string) => (locale === "en" ? `/en/project/${id}` : `/projekat/${id}`);
   const category = (p: Project) => categoryLabel(p.category, locale);
 
@@ -362,7 +362,7 @@ export function ProjectNotFound() {
       <h1 className="font-display text-4xl font-semibold">{t.notFoundTitle}</h1>
       <p className="mt-3 text-muted-foreground">{t.notFoundText}</p>
       <Button asChild className="mt-6">
-        <Link to={locale === "en" ? "/en" : "/"} hash={ids.portfolio}>
+        <Link to={locale === "en" ? "/en/" : "/"} hash={ids.portfolio}>
           {t.backToPortfolio}
         </Link>
       </Button>
