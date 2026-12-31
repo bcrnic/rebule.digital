@@ -196,7 +196,7 @@ export function LandingPageView({ path }: { path: string }) {
                   </Link>
                 </Button>
                 <Button variant="heroOutline" size="lg" className="rounded-2xl" asChild>
-                  <Link to="/cene-izrade-sajta">Svi paketi</Link>
+                  <Link to="/cene-izrade-sajta/">Svi paketi</Link>
                 </Button>
               </div>
             </aside>
@@ -209,7 +209,7 @@ export function LandingPageView({ path }: { path: string }) {
         {project && (
           <section className="mx-auto max-w-[90rem] px-5 pb-20 lg:px-10">
             <Link
-              to="/projekat/$id"
+              to="/projekat/$id/"
               params={{ id: project.id }}
               className="glass glass-hover group grid items-center gap-8 overflow-hidden p-6 sm:p-8 md:grid-cols-2"
             >

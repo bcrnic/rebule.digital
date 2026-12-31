@@ -14,25 +14,25 @@ const audiences = [
     title: "Frizerski i kozmetički saloni",
     text: "Cenovnik, galerija radova i zahtev za termin porukom.",
     example: "Modni Frizer Vojkan",
-    link: { to: "/sajt-za-frizerski-salon" },
+    link: { to: "/sajt-za-frizerski-salon/" },
   },
   {
     title: "Majstori i zanatlije",
     text: "Jasne usluge, dugme za hitan poziv i zakazivanje pregleda.",
     example: "REMIELECTRIC",
-    link: { to: "/sajt-za-majstore" },
+    link: { to: "/sajt-za-majstore/" },
   },
   {
     title: "Konsultanti i agencije",
     text: "Ponuda, rezultati i forma za poslovne upite umesto PDF brošure.",
     example: "MiSolutions",
-    link: { to: "/projekat/$id", params: { id: "misolutions" } },
+    link: { to: "/projekat/$id/", params: { id: "misolutions" } },
   },
   {
     title: "Investitori i nekretnine",
     text: "Katalog stanova sa cenama, tlocrtima i oznakom slobodnih.",
     example: "Residence",
-    link: { to: "/projekat/$id", params: { id: "residence" } },
+    link: { to: "/projekat/$id/", params: { id: "residence" } },
   },
 ] as const;
 

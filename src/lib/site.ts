@@ -22,4 +22,13 @@ export const CONTACT = {
   city: "Novi Sad",
 };
 
-export const absoluteUrl = (path = "/") => `${SITE_URL}${path === "/" ? "" : path}`;
+/**
+ * Adrese stranica se završavaju kosom crtom: Netlify servira folder/index.html i svaku adresu bez
+ * kose crte preusmerava na onu sa njom. Fajlovi (slike) ostaju kakvi jesu, a # i ? se čuvaju.
+ */
+export function withTrailingSlash(path: string) {
+  const [, page = "", rest = ""] = path.match(/^([^?#]*)(.*)$/) ?? [];
+  return page.endsWith("/") || /\.[a-z0-9]+$/i.test(page) ? path : `${page}/${rest}`;
+}
+
+export const absoluteUrl = (path = "/") => `${SITE_URL}${withTrailingSlash(path)}`;

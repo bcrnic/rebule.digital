@@ -28,7 +28,7 @@ function NotFoundComponent() {
         <p className="mt-2 text-sm text-muted-foreground">{t.text}</p>
         <div className="mt-6">
           <Link
-            to={locale === "en" ? "/en" : "/"}
+            to={locale === "en" ? "/en/" : "/"}
             className="inline-flex items-center justify-center rounded-xl bg-primary px-5 py-2.5 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
           >
             {t.back}
@@ -61,7 +61,7 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
             {t.retry}
           </button>
           <a
-            href={locale === "en" ? "/en" : "/"}
+            href={locale === "en" ? "/en/" : "/"}
             className="inline-flex items-center justify-center rounded-md border border-input bg-background px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-accent"
           >
             {t.home}

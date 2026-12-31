@@ -9,6 +9,7 @@ import { RollCtaInner } from "@/components/ui/roll-cta";
 import { rollCtaClass } from "@/components/ui/roll-cta-class";
 import { ShuffleText } from "@/components/ui/shuffle-text";
 import { alternatePath, useLocale, useSectionIds, useUi } from "@/lib/i18n";
+import { withTrailingSlash } from "@/lib/site";
 
 const navKeys = [
   "home",
@@ -29,7 +30,7 @@ function LanguageSwitch({ className = "" }: { className?: string }) {
   const target = locale === "en" ? "sr" : "en";
   return (
     <a
-      href={alternatePath(pathname, target)}
+      href={withTrailingSlash(alternatePath(pathname, target))}
       hrefLang={target === "en" ? "en" : "sr"}
       lang={target === "en" ? "en" : "sr"}
       aria-label={t.switchAria}
@@ -44,7 +45,7 @@ export function SiteHeader() {
   const locale = useLocale();
   const t = useUi().header;
   const ids = useSectionIds();
-  const home = locale === "en" ? "/en" : "/";
+  const home = locale === "en" ? "/en/" : "/";
   const navItems = navKeys.map((key) => [t.nav[key], ids[key]] as const);
   // Na telefonu kraći meni: bez "Početna" (logo vodi na vrh) i bez "Utisci".
   const mobileNavItems = navKeys
